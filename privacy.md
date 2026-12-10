@@ -22,7 +22,7 @@ When the app detects motion, it saves a short video clip to the app's storage on
 - can be deleted by you at any time in the app,
 - are removed when you delete the app.
 
-Depending on your iPhone settings, the app's data may be included in your own iCloud or computer backups. Apple handles those backups under its own privacy policy, and we have no access to them.
+Recordings are stored only in the app's storage on your iPhone and are excluded from iCloud and computer backups. They are deleted when you delete them in the app or uninstall the app. 
 
 ## Sharing and saving clips
 
